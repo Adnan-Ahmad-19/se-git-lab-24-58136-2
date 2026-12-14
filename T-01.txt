@@ -1,0 +1,9 @@
+Card Serial: T-01
+
+User Story:
+As an Admin,
+I want to review submitted property listings,
+So that I can check completeness and suitability.
+
+Acceptance Criteria:
+Pending listings show submitted details and photos for review.
